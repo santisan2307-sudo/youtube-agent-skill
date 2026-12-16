@@ -1,0 +1,4 @@
+python scripts/create_project.py \
+  --title "Video pertama saya" \
+  --format shorts \
+  --language id
